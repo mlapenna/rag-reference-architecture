@@ -4,6 +4,8 @@ A reference architecture for an **enterprise, security-first RAG platform** buil
 
 This repo is a **design artifact** — a single Excalidraw diagram plus this written rationale. The focus is the reasoning: how a real problem is translated into a cloud architecture, how the pieces connect, and *why* each decision was made.
 
+> Designed by **Mariano La Penna** — [LinkedIn](https://www.linkedin.com/in/marianolapenna) · [Portfolio](https://marianolapenna.tech) · [GitHub](https://github.com/mlapenna)
+
 ![Architecture diagram](architecture.png)
 
 - 🔍 **High-resolution / zoomable:** [`architecture.svg`](architecture.svg)
